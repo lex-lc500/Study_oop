@@ -19,7 +19,6 @@ public static class Program
     {
         var service = new RunService();
 
-        // todo: можно переписать на ввод с консоли
 
         switch (RUN_TASK_NUMBER)
         {
